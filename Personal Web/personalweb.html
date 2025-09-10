@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <title>Personal Web</title>
+
+    <style>
+      /* Added styles for project cards with images */
+      .project-card {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        background: #e3edf9;
+        padding: 15px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 6px rgb(0 0 0 / 0.1);
+      }
+
+      .project-card img {
+        width: 120px;
+        height: auto;
+        border-radius: 8px;
+        object-fit: cover;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      }
+
+      .project-card div {
+        flex: 1;
+      }
+    </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h2 class="logo">Portfolio</h2>
+    <ul>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#video">LOML</a></li>
+    </ul>
+    <button id="darkToggle" class="dark-btn">🌙</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="profile">
+    <img src="me.png" alt="Profile Picture" />
+  </div>
+  <div class="intro">
+    <h1>John Kenneth Alcantara</h1>
+    <p class="role">Gwapo lang</p>
+    <a href="#projects" class="btn">Unswek</a>
+  </div>
+</section>
+
+<section id="skills" class="card-section fade-in">
+  <div class="card">
+    <h3>Skills</h3>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Node.js</li>
+      <li>Python</li>
+    </ul>
+  </div>
+</section>
+
+<section id="hobbies" class="card-section fade-in">
+  <div class="card">
+    <h3>Hobbies</h3>
+    <ul>
+      <li>Photography</li>
+      <li>Travel</li>
+      <li>Reading</li>
+      <li>Music</li>
+      <li>Gaming</li>
+      <li>Fitness</li>
+    </ul>
+  </div>
+</section>
+
+<section id="gallery" class="card-section fade-in">
+  <div class="card">
+    <h3>Gallery</h3>
+    <div class="gallery">
+      <div class="box">
+        <img src="hya.png" alt="i1" />
+      </div>
+      <div class="box">
+        <img src="knithya.png" alt="i2" />
+      </div>
+      <div class="box">
+        <img src="maroon-_2_.png" alt="" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="video" class="card-section fade-in">
+  <div class="card">
+    <h3>LOVE OF MY LIFE</h3>
+    <div class="video">
+      <div class="box">
+        <video muted loop playsinline>
+          <source src="vid.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <h2>Student Projects</h2>
+  
+  <a href="unswek.html" class="project-card">
+    <img src="Screenshot (1).png" alt="Portfolio Website Image" />
+    <div>
+      <h3>PROJECT 2</h3>
+      <p>CHAT GPT CLONE</p>
+    </div>
+  </a>
+
+  <a href="watermelon.html" class="project-card">
+    <img src="Screenshot 2025-08-07 201042.png" alt="E-commerce Dashboard Image" />
+    <div>
+      <h3>PROJECT 1</h3>
+      <p>BOOTSTRAP</p>
+    </div>
+  </a>
+</section>
+
+
+<footer>
+  <p>© 2025 John Kenneth Alcantara | All rights reserved.</p>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>
